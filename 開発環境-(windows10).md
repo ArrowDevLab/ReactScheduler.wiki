@@ -1,18 +1,18 @@
 ## 開発環境構築 Windows10編    
 ### パッケージ管理ツール
-1. 実行ポリシー変更  
+* 実行ポリシー変更  
     Windows PowerShellを起動し下記コマンドを実行
     > ポリシー変更の警告が表示されるので「Y」を入力する  
     ```
     PS> set-executionpolicy unrestricted -s cu
     ```
-1. Scoopインストール
+* Scoopインストール
     ```
     PS> iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
     ```
   
 ### コマンドプロンプトの設定
-1. Linuxコマンド群のインストール
+* Linuxコマンド群のインストール
     > 全ユーザー共通用にsudoもインストール
     ```
     > scoop install sudo
@@ -20,26 +20,32 @@
     ```
   
 ### gitインストール
-1. gitクライアント
+* gitクライアント
     ```
     sudo scoop install git --global
     ```
 
 ### Node.jsインストール
-1. Node v6.11.5インストール
+* Node v6.11.5インストール
     > nvmインストール後、nodeのインストールでエラーとなる場合はコマンドプロンプトを再起動する  
     ```
     > scoop install nvm
     > nvm install 6.11.5
     ```
 
+### windows-build-toolsインストール
+* node-gypコンパイル用にインストール
+    ```
+    npm install --global windows-build-tools
+    ```
+
 ### yarnインストール
-1. npm互換のパッケージ管理ツールyarnインストール
+* npm互換のパッケージ管理ツールyarnインストール
     ```
     npm install -g yarn
     ```
 
-### その他インストール
+## その他インストール
 1. PostgreSQL
     ```
     sudo scoop install postgresql --global
