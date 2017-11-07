@@ -19,6 +19,12 @@
     > sudo scoop install gow --global
     ```
   
+### gitインストール
+1. gitクライアント
+    ```
+    sudo scoop install git --global
+    ```
+
 ### Node.jsインストール
 1. v6.11.5インストール
     > nvmインストール後、nodeのインストールでエラーとなる場合はコマンドプロンプトを再起動する  
