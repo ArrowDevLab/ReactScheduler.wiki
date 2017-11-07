@@ -1,10 +1,28 @@
-# 開発環境構築 Windows10編  
-## パッケージ管理  
-### Scoopインストール
+## 開発環境構築 Windows10編    
+### パッケージ管理ツール
 1. 実行ポリシー変更  
-Windows PowerShellを起動し下記コマンドを実行
-```
-PS> set-executionpolicy unrestricted -s cu
-PS> iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
-```
-ポリシー変更の警告が表示されるので「Y」を入力する  
+    Windows PowerShellを起動し下記コマンドを実行
+    > ポリシー変更の警告が表示されるので「Y」を入力する  
+    ```
+    PS> set-executionpolicy unrestricted -s cu
+    ```
+1. Scoopインストール
+    ```
+    PS> iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
+    ```
+  
+### コマンドプロンプトの設定
+1. Linuxコマンド群のインストール
+    > 全ユーザー共通用にsudoもインストール
+    ```
+    > scoop install sudo
+    > sudo scoop install gow --global
+    ```
+  
+### Node.jsインストール
+    ```
+    > scoop install nvm
+    > nvm install 6.11.5
+    ```
+    > nvmインストール後、nodeのインストールでエラーとなる場合はコマンドプロンプトを再起動する
+
