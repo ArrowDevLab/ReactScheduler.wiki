@@ -41,5 +41,8 @@
 
 ### その他インストール
 1. PostgreSQL
+    ```
+    sudo scoop install postgresql --global
+    ```
 1. [vs code](https://code.visualstudio.com)
 
