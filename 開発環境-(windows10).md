@@ -22,7 +22,7 @@
 ### gitインストール
 * gitクライアント
     ```
-    sudo scoop install git --global
+    > sudo scoop install git --global
     ```
 
 ### Node.jsインストール
@@ -36,19 +36,19 @@
 ### windows-build-toolsインストール
 * node-gypコンパイル用にインストール
     ```
-    npm install --global windows-build-tools
+    > npm install --global windows-build-tools
     ```
 
 ### yarnインストール
 * npm互換のパッケージ管理ツールyarnインストール
     ```
-    npm install -g yarn
+    > npm install -g yarn
     ```
 
 ## その他インストール
 1. PostgreSQL
     ```
-    sudo scoop install postgresql --global
+    > sudo scoop install postgresql --global
     ```
 1. [vs code](https://code.visualstudio.com)
 
