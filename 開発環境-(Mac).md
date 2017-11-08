@@ -27,5 +27,8 @@
 
 ### その他インストール
 1. PostgreSQL
+    ```
+    $ brew install postgresql
+    ```
 1. [vs code](https://code.visualstudio.com)
 
