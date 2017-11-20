@@ -45,6 +45,15 @@
     > npm install -g yarn
     ```
 
+### Docker環境
+* [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp)インストール
+* Dockerインストール
+    ```
+    > scoop install docker docker-compose docker-machine
+    ```
+* docker-machine の作成
+
+
 ## その他インストール
 1. PostgreSQL
     ```
