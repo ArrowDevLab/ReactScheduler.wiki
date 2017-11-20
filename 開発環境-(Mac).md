@@ -25,11 +25,18 @@
     $ npm install -g yarn
     ```
 
+### Docker環境
+* [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp)インストール
+* Dockerインストール
+    ```
+    > brew install docker docker-compose docker-machine
+    ```
+* docker-machine の作成
+    ```
+    > docker-machine create --driver virtualbox dev01
+    ```
+
 ### その他インストール
-1. PostgreSQL
-    ```
-    $ brew install postgresql
-    ```
 1. [vs code](https://code.visualstudio.com)
 
 1. [sourcetree](https://ja.atlassian.com/software/sourcetree)
