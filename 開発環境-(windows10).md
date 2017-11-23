@@ -50,6 +50,7 @@
 * Dockerインストール
     ```
     > scoop install docker docker-compose docker-machine
+    > scoop install openssh
     ```
 * docker-machine の作成
     ```
