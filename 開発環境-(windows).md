@@ -1,4 +1,4 @@
-## 開発環境構築 Windows10編    
+## 開発環境構築 Windows編    
 ### パッケージ管理ツール
 * 実行ポリシー変更  
     Windows PowerShellを起動し下記コマンドを実行
