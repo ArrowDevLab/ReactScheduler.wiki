@@ -31,10 +31,6 @@
     ```
     > brew install docker docker-compose docker-machine
     ```
-* docker-machine の作成
-    ```
-    > docker-machine create --driver virtualbox dev01
-    ```
 
 ### その他インストール
 1. [vs code](https://code.visualstudio.com)
