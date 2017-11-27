@@ -51,7 +51,7 @@
     ```
 
 ### Docker環境
-> [DockerToolBox](https://www.docker.com/products/docker-toolbox)をインストールするだけの方が良いかも  
+> [DockerToolBox](https://github.com/docker/toolbox/releases)をインストールするだけの方が良いかも  
 * [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp)インストール
 * Dockerインストール
     ```
