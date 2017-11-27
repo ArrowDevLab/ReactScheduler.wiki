@@ -27,7 +27,7 @@
 ### gitインストール
 * gitクライアント
     ```
-    > sudo scoop install git --global
+    > sudo scoop install git-with-openssh --global
     ```
 
 ### Node.jsインストール
@@ -56,7 +56,6 @@
 * Dockerインストール
     ```
     > scoop install docker docker-compose docker-machine
-    > scoop install openssh
     ```
 
 ## その他インストール
