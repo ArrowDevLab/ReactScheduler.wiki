@@ -1,5 +1,10 @@
 ## 開発環境構築 Windows編    
 ### パッケージ管理ツール
+* windows10以外の場合  
+    [Windows PowerShell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595)をインストールする  
+    > 再起動が必要  
+    * 64bitの場合 Windows6.1-KB2506143-x64.msu 
+    * 32bitの場合 Windows6.1-KB2506143-x86.msu  
 * 実行ポリシー変更  
     Windows PowerShellを起動し下記コマンドを実行
     > ポリシー変更の警告が表示されるので「Y」を入力する  
