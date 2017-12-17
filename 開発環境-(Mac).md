@@ -25,12 +25,9 @@
     $ npm install -g yarn
     ```
 
-### Docker環境
+### テスト環境
 * [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp)インストール
-* Dockerインストール
-    ```
-    > brew install docker docker-compose docker-machine
-    ```
+* [Vagrant](https://www.vagrantup.com)インストール
 
 ### その他インストール
 1. [vs code](https://code.visualstudio.com)
