@@ -54,7 +54,7 @@
 * [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp)管理者権限でインストール 
 * [Vagrant](https://www.vagrantup.com)インストール
 * [DockerToolBox](https://github.com/docker/toolbox/releases)インストール  
-    VirtualBoxはバージョンが古いため選択しないこと  
+    DockerToolBox内のVirtualBoxはバージョンが古いため選択しないこと  
   
 ## その他インストール
 1. [vs code](https://code.visualstudio.com)
