@@ -55,6 +55,7 @@
 * [Vagrant](https://www.vagrantup.com)インストール
 * [DockerToolBox](https://github.com/docker/toolbox/releases)インストール  
     DockerToolBox内のVirtualBoxはバージョンが古いため選択しないこと  
+    Docker KitematicはWindows10Homeエディションでは利用できないためインストール不要  
   
 ## その他インストール
 1. [vs code](https://code.visualstudio.com)
