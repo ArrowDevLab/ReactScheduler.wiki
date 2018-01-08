@@ -53,6 +53,9 @@
 ### テスト環境
 * [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp)管理者権限でインストール 
 * [Vagrant](https://www.vagrantup.com)インストール
+    ```
+    > vagrant plugin install vagrant-vbguest
+    ```
 * [DockerToolBox](https://github.com/docker/toolbox/releases)インストール  
     DockerToolBox内のVirtualBoxはバージョンが古いため選択しないこと  
     Docker KitematicはWindows10Homeエディションでは利用できないためインストール不要  
